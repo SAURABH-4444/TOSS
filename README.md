@@ -49,3 +49,4 @@ These dependencies retain their respective licenses. This repository's project c
 ## Maintainer
 
 [Saurabh Thakur](https://github.com/SAURABH-4444).
+[Uday Sharma](https://github.com/udaysharma-18).
